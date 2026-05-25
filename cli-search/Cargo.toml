@@ -1,0 +1,14 @@
+[package]
+name = "rgrep"
+version = "0.1.0"
+edition = "2021"
+description = "High-performance CLI file search utility"
+
+[[bin]]
+name = "rgrep"
+path = "src/main.rs"
+
+[dependencies]
+rayon = "1.10"
+regex = "1.11"
+walkdir = "2.5"
